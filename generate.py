@@ -8,7 +8,7 @@ from xml.etree import ElementTree
 from activity import calendar_svg
 from stats import collect
 
-start, exam = date(2026,10,11), date(2027,12,25)  # Estimated exam date
+start, exam = date(2026,10,11), date(2027,12,18)  # Estimated exam date
 today = datetime.now(timezone(timedelta(hours=8))).date()
 data = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8-sig')) if len(sys.argv)>1 else collect()
 assets = Path('assets')

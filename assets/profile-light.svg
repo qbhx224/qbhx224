@@ -306,11 +306,11 @@
 <text class="line" style="animation-delay:700ms" x="540" y="700" fill="#a34213" >Target</text>
 <text class="line" style="animation-delay:700ms" x="1090" y="700" fill="#193857" text-anchor="end">NUIST</text>
 <path d="M622.6 696H1019.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text class="line" style="animation-delay:726ms" x="540" y="726" fill="#a34213" >Est. 2027-12-25</text>
-<text class="line" style="animation-delay:726ms" x="1090" y="726" fill="#193857" text-anchor="end">371 days left</text>
+<text class="line" style="animation-delay:726ms" x="540" y="726" fill="#a34213" >Est. 2027-12-18</text>
+<text class="line" style="animation-delay:726ms" x="1090" y="726" fill="#193857" text-anchor="end">364 days left</text>
 <path d="M727.0 722H926.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:752ms" x="540" y="752" fill="#a34213" >Progress</text>
-<text class="line" style="animation-delay:752ms" x="1090" y="752" fill="#193857" text-anchor="end">15.7%</text>
+<text class="line" style="animation-delay:752ms" x="1090" y="752" fill="#193857" text-anchor="end">15.9%</text>
 <rect x="671" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
 <rect x="681" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
 <rect x="691" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
