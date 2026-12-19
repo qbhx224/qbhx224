@@ -1,106 +1,352 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 582" width="1120" height="582">
-<rect width="1120" height="582" rx="18" fill="#f6f8fa"/>
-<g font-family="Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" fill="#263649" xml:space="preserve">
-<text x="15" y="27.00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,xooo####8WWWWWW8WWWW888WWW8WWWW888W8WW888WWWWWWWWWWWWWWWW8#x,</text>
-<text x="15" y="37.85">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=o##88WWWWWWWWWWWW8WWWWWWWWWWW888WWWWWWWWWWWWWWW$$WWWWWWWWWW+</text>
-<text x="15" y="48.70">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;oWWWWWWWWWWWW88WWWW8WWWWWW8888WWWWWWWWWWWWW$WWWWWWW8WWWWWW8:</text>
-<text x="15" y="59.55">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;8WWWWWW$WWWW88WWWW8WWWWWWW888WWWWWWWWWWWWWWW$WWWWWWW88WWW$W8+</text>
-<text x="15" y="70.40">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.oW$WWWW$$WWWW8WWWW8WWWWWWWWW888W8WWWW8WWWWWWWWW$WWWWWWWW8WWW$WW+</text>
-<text x="15" y="81.25">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,#$$WWWW$$WWWW88WWW8WWWWWWWWW888WWWWWWWW88WWWWWWWWWWWW8WWWWWWWW$WW:</text>
-<text x="15" y="92.10">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:#$$WWWW$$WWWW88WWW8WWW$WWWWWW88WWWWWWWWWW8WWWWWWWWWWWWWWWWWWWWWWW$8</text>
-<text x="15" y="102.95">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,#$$WWWW$$$WWW88WWWWWWW8$WWWWWW8WWWWWWW$WWWWWWWWWWWWWWW$W8WWWWWWWWWWW+</text>
-<text x="15" y="113.80">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$W$$W$$$$WWW8W$W8888#W$WWW$WWWWW8WWW$W8WW8WWWWWWWW$WWWWW8WWWW8WWWWWo:</text>
-<text x="15" y="124.65">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;o8$$W$$W$$$WWWWW$$WWWWW$$$WWWWWWWWWWWWWWWWWWWWWWWWWWW$WWWWWWWWWWWWWWWW8+</text>
-<text x="15" y="135.50">&#160;&#160;&#160;&#160;&#160;=;;+o8W$$$$$$$$$WWWWW$WWWWWWW$WWWWWWWW88WWWWWWWWWW8WW$W$$$W$WWWWWWWWWW8WWW$W+</text>
-<text x="15" y="146.35">&#160;&#160;&#160;&#160;&#160;&#160;:=xo8W$$$$$$$$$WWWW$$WWWWWW88WWWWWWW88WWWW8#x#WWW88WWWW$$$$WW$$WWWWWWWW$WWWo.</text>
-<text x="15" y="157.20">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=8W$$$$$$$$$WWWW$$WWWWWo+oWWW8WW888WWWW8===#8WW88WWW$$$$$$$$WWWW$$W8$$W$W:</text>
-<text x="15" y="168.05">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=8W$$$$$$$$$$WWWWWWWW8+;=+88888888WWWW8+;==+o88WW8WWWW$$$$$$$WWW$$WW$$$WW+</text>
-<text x="15" y="178.90">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;W$$$$$$$$$$$$WWWWWW8+;;=+o8888888W8WW8o##xxxx#888WWWWW$$$$$$WWW$$WW$$$$$#=&#160;&#160;&#160;&#160;&#160;&#160;:</text>
-<text x="15" y="189.75">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,W$$$$$$$$$$$$WWWWWWo+ooxoo####888##8W8=;;:::;=x#88WWWW$$$$$$$W$$$$W$$$$$$W8o==x8,</text>
-<text x="15" y="200.60">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$$$$$$$$$$$$WWW8o+=;:::=x########888=;:::::;==xo8WWWW$$$$$$W$$$WW$$$$$WWWWWW#;</text>
-<text x="15" y="211.45">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;W$$$$$$$$$$$$WWW8=;:::::;+o########88+;=xooo#######8WWW$$$$$W$$$WW$$$$$WWWW#=:.</text>
-<text x="15" y="222.30">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;oW$W$$$$$$$WWW88x=+xoxxoooooooooo###8oxx+<tspan fill="#007e99">@@@@@@@@</tspan>o88#8W$$$$$$$$$WW$$$$W#ox:,.</text>
-<text x="15" y="233.15">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:8$$W$$$$$$WW8W88#x==<tspan fill="#007e99">@@@@@@@</tspan>xooooooo#8+;;;<tspan fill="#007e99">@@@@@@@</tspan>=+==oW$$$$$$$$WWW$$$o,..</text>
-<text x="15" y="244.00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=W$$WW$$WWWWW88x==;;<tspan fill="#007e99">@@@@@@@</tspan>;+xxooooo##====+====+=;;=#WWW$$$$$WWW$$$W</text>
-<text x="15" y="254.85">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;xWW$WWWWWW88888x;;;=<tspan fill="#007e99">@@@</tspan>;;;;==+xxxxxxox+;;;;;;;;::;xWWWWW$$$WWWW$$W:</text>
-<text x="15" y="265.70">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=#xWWWWWW8o######x==;;;;::::;==+++xxxxx+=;;;::::;x888WW$$$WWWWW$W;</text>
-<text x="15" y="276.55">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#;&#160;&#160;=8WWWWx;=++====;:::::::::;;;===;;;;;;;;::::=x##8WWWW$WWWWWW#,</text>
-<text x="15" y="287.40">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.=o,&#160;&#160;&#160;&#160;&#160;:#WWW=:;=;;:::::::::::;;;;;;;;;;::::::;=xo##888WWWWWWWW8;</text>
-<text x="15" y="298.25">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=WW8=:+::::::::::::::;;;;:::::;;:;=+xoooo#oo8WWWWWWW=</text>
-<text x="15" y="309.10">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8WWW#xx:::::::::::::::::::::::::::;;=====;xWWWWW8=</text>
-<text x="15" y="319.95">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8W8WWW8o:::::::::::::::::::;;:::::::;;;;;xW$$$Wo</text>
-<text x="15" y="330.80">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=W8#x8WW8o::::::::::;;;===;;;:::::::::::=#$$$$$o</text>
-<text x="15" y="341.65">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+8#o=&#160;;WWWW8=::::::::::::::::::::::::::;oW$$$$W#8o;</text>
-<text x="15" y="352.50">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,+xx88o=:&#160;&#160;&#160;oWW8W8o;::::::::::::::::::::::;xW$$$$$$+</text>
-<text x="15" y="363.35">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;....&#160;&#160;&#160;&#160;&#160;oWWW8WW8x=::::::::::::::::::=xW$$$$$$$$#.</text>
-<text x="15" y="374.20">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#8W8WWWWWW#+;:::::::::::::++oW$$W$$$$WW$8o+;;=;</text>
-<text x="15" y="385.05">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=##8W8WWWWWW88o=::::::::=+=;;W$$$W$W$$W<tspan fill="#007e99">#%#</tspan>88#x:</text>
-<text x="15" y="395.90">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+#oxx#<tspan fill="#007e99">#</tspan>88WWWWWWWox+;::=++;:::xW$$W$$<tspan fill="#007e99">#</tspan>WW$W<tspan fill="#007e99">xxxx+</tspan></text>
-<text x="15" y="406.75">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,;;;::;<tspan fill="#007e99">xxxx%</tspan>8W8WWWWo==xox=;::::;#WW$WW$<tspan fill="#007e99">###</tspan>8WW<tspan fill="#007e99">%xxxx~</tspan></text>
-<text x="15" y="417.60">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">+xxx%#</tspan>88<tspan fill="#007e99">#</tspan>WWWWW$#xx+===+x#W$W$WWWWWW<tspan fill="#007e99">@#####%%xxx+~</tspan></text>
-<text x="15" y="428.45">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">~</tspan>&#160;&#160;<tspan fill="#007e99">~~~xxxxx%%#%#</tspan>88888$@@@@@@@@@@@@$$$$$WWW8<tspan fill="#007e99">##%%%xxxxxxx~</tspan></text>
-<text x="15" y="439.30">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">+xxxxxxxxxxxxxxx%xxx%#####%####</tspan>@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">%%%%%%%%xxxxxx+</tspan></text>
-<text x="15" y="450.15">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">xxxxxxxxx%%%xxxxxx%%%%%##%%%%%%%#</tspan>@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">@%%%%%%%%xxxxxx+</tspan></text>
-<text x="15" y="461.00">&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">~xxxxxxxxxxx%%x%xxxxxx%%%%@@@@@###</tspan>$@@@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">#%%%%%%%%xxxxxx</tspan></text>
-<text x="15" y="471.85">&#160;&#160;&#160;<tspan fill="#007e99">~+xxxxxxxxxxxxxx%x%xxxxxxx%%x</tspan>$@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">@%%%%%%#%xxxxx</tspan></text>
-<text x="15" y="482.70"><tspan fill="#007e99">+x%xxxxxxxxx%xxxxxxxx%xxxxxxx%%x#</tspan>@@@@@@@@@@@@@@@@@@@$8#$@@@@@@@@@@<tspan fill="#007e99">@%%%#%%xxxxx</tspan></text>
-<text x="15" y="493.55"><tspan fill="#007e99">x%xxxxxxxxxxxxxxxxxxxxxxxxxxx%%%x</tspan>$@@@@@@@@$$$$WW88ox++#@@@@@@@@@@@@@<tspan fill="#007e99">@#%xxxxxxxx+++</tspan></text>
-<text x="15" y="504.40"><tspan fill="#007e99">x%xxxxxxxxxxxxxxxxxxxxxxxxxxxx%%x%</tspan>@@@@@@@@$W8#oo++o#8$@@@@@@@@@@@@@@$<tspan fill="#007e99">@%xxxxxxxxxxxx~</tspan></text>
-<text x="15" y="515.25"><tspan fill="#007e99">xx%xxxxxxxxxxxxxxxxxxxxxxxxxxx%%xx</tspan>$@@@@@@@@@@@$@xx$$$$$$$@@@@@@@@@@<tspan fill="#007e99">#xxxxxxxxxxxxxxxx+</tspan></text>
-<text x="15" y="526.10"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%xx%</tspan>@@@@@8#oooooox+ooooooo#@@@@@@@$<tspan fill="#007e99">%xxxxxxxxxxxxxxxxxxxx+</tspan></text>
-<text x="15" y="536.95"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</tspan>$@@@@@@@@@@@@8+$@@@@@@@@@@@@@W<tspan fill="#007e99">%xxxxxxxxxxxxxxxxxxxxxxx+</tspan></text>
-<text x="15" y="547.80"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%</tspan>@@@@@@@@@@@@$+W@@@@@@@@@@@@<tspan fill="#007e99">#xxxxxxxxxxxxxxxxxxxxxxxxxx~</tspan></text>
-<text x="15" y="558.65"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx@</tspan>@@@@@@@@@@@$+8$$$$$$$$$$$<tspan fill="#007e99">#x%xxxxxxxxxxxxxxxxxxxxxxxxxx+</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="844" viewBox="0 0 1120 844">
+<style>
+           @keyframes load{from{opacity:.55}to{opacity:1}}
+           @keyframes blink{0%,53%,56%,100%{opacity:1}54%,55%{opacity:0}}
+           @keyframes cursor{50%{opacity:0}}
+           .eyes{animation:blink 5s infinite}
+           .cursor{animation:cursor 1s steps(1) infinite}
+           .line{animation:load .15s both}
+           @media(prefers-reduced-motion:reduce){.line,.cursor,.eyes{animation:none}}
+           </style>
+<rect width="1120" height="844" rx="18" fill="#f6f8fa"/>
+<g font-family="Consolas, &quot;Liberation Mono&quot;, monospace" font-size="7.1" fill="#263649" xml:space="preserve">
+<text class="line" style="animation-delay:0ms" x="16" y="31.00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:=oooooooo##8WWWWWWW88WWWWW8888WWWW88WWW8888WW8WW8888WWWWWWWWWWWWWWWWWWWW8###</text>
+<text class="line" style="animation-delay:11ms" x="16" y="39.55">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;x##88888WWWWWWWWWWWWWWW8WWWWWWWWWWWWW8888WWWWWWWWWWWWWWWWWWW$$WWWWWWWWWWWW8o</text>
+<text class="line" style="animation-delay:22ms" x="16" y="48.10">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=x##8WWWWWWWWWWWWWWW88WWWWWW8WWWWWWW8888WWWWWW88WWWWWW8W$WWWWWWWWW8WWWWWWWW8x</text>
+<text class="line" style="animation-delay:33ms" x="16" y="56.65">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+#WWWWWWWW$$WWWW88WWWWWW8WWWWWWWW88888WWWWWWWWW8WWW8W8W$WWWWWWWWW88WWWWWWWWo</text>
+<text class="line" style="animation-delay:44ms" x="16" y="65.20">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+8WWWWWWWW$WWWWW88WWWWW88WWWWWWWWW8888WWW8WWWWWWWWWWWWWWW$WWWWWWWWW88WWWWW$WW#+</text>
+<text class="line" style="animation-delay:55ms" x="16" y="73.75">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;oW$$WWWWW$$WWWWW88WWWW88WWWWWWWWWWW8888W8W8WW$W8WWWWWWWWWWW$WWWWWWWWWW88WWWW$WW8=</text>
+<text class="line" style="animation-delay:66ms" x="16" y="82.30">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=8W$$WWWWW$$WWWWW88WWWW88WWW$WWWWWWW8888WW8WWWW$W888WWWWWWWWWWWWWWW8WWWWWWWWWWW$WW#</text>
+<text class="line" style="animation-delay:77ms" x="16" y="90.85">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+8$$$WWWWW$$WWWWW88WWWWW8WWW$$WWWWWWW888WWWWWWWWWWWW88WWWWWWWWWWWWW$W8WWWWWWWWWWWW$Wo</text>
+<text class="line" style="animation-delay:88ms" x="16" y="99.40">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+W$$$WWWW$$$$WWWW88WWWW8WWWWWW$WWWWWWW88WWWWWWWWWWWWWWWWWWWWWWWWWWWW$WW8WWWWW8WWWWWW$8+</text>
+<text class="line" style="animation-delay:99ms" x="16" y="107.95">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+8W$$WW$WW$$$$WWWW8W$WW8WWWW8#$WWWWWWWW8WWWWWWWW$$W8WWWWWWWWWWWWW$WWWW$WWWWWWWW8WWWWWWWo</text>
+<text class="line" style="animation-delay:110ms" x="16" y="116.50">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;x8W$$W$$WW$$$$$WWW88W$W8888##8$$W$WWWWWW8WWWWWWWW$W88WW8WWWWWWWWWW$$WWW$WW8WWWWWW8WWWWWW#x</text>
+<text class="line" style="animation-delay:121ms" x="16" y="125.05">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;x#W$$W$$$WW$$$$WWWW8W$$WWWWW$$$$$W$WWWWWWWWWWWWWWWWWW8WWW8WW$WWWWWWW$WWW$WWWWWWWWW8WWWWWW8+</text>
+<text class="line" style="animation-delay:132ms" x="16" y="133.60">&#160;&#160;&#160;&#160;&#160;&#160;x#xxxx#8W$$$$$$$$$$$$WWWWW$$WWWWWWWWW$WWWWWWWWWW888WWWWWWWWWWWW88WW$WW$$$W$$WW$WWWWWWWWWW8WWW$WWx=</text>
+<text class="line" style="animation-delay:143ms" x="16" y="142.15">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;##oo#8W$$$$$$$$$$$$WWWW$$$WWWWWWWWWWWWWWWWWWW888WWWWW88o#WWWWW88WWWWW$$$$$WW$$$W8WWWWWW8WWWW$$#=</text>
+<text class="line" style="animation-delay:154ms" x="16" y="150.70">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=o8$$$$$$$$$$$$$WWWW$$$WWWWWWW#x#WWWW8WWW8888WWWW88===#8WWWW88WWW$W$$$$$W$$$WWWWW$$WWW$$WW$W+</text>
+<text class="line" style="animation-delay:165ms" x="16" y="159.25">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$$$$$$$$$$$$$WWWW$$$WWWWWWo==x888888WW888WWWWW8+;;==o88WWW88WWW$W$$$$$$$$$WWWW$$$WW$$$WW$o</text>
+<text class="line" style="animation-delay:176ms" x="16" y="167.80">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$$$$$$$$$$$$$$$WW$$WWWWW8=;;==o888888888WWWWW8#===+++o#888W8WWWWWW$$$$$$$$WWWW$$$WW$$$$$$8=</text>
+<text class="line" style="animation-delay:187ms" x="16" y="176.35">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;oW$$$$$$$$$$$$$$$WWWWWWWW#=;;;=+x#88888888W88WW8###ox++xxo#8888WWWWW$$$$$$$$WWWW$$$WWW$$$$$Wo+&#160;&#160;&#160;&#160;&#160;&#160;&#160;o</text>
+<text class="line" style="animation-delay:198ms" x="16" y="184.90">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+W$$$$$$$$$$$$$$$WWWWWWW8x+xooooo######8W8###WW8x;;;::::;=+o#888WWWWW$$$$$$$$WW$$$$WWW$$$$$$WW8###8###</text>
+<text class="line" style="animation-delay:209ms" x="16" y="193.45">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+W$$$$$$$$$$$$$$$WWWWWW8o+==;::;=+#######8###888x;;:::::::;=+x#88WWWWW$$W$$$$WW$$$$WWW$$$$$$WWWWWWWWx:</text>
+<text class="line" style="animation-delay:220ms" x="16" y="202.00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$$$$$$$$$$$$$$$WWWW8o;;::::::;=x###########88o=:::;;==+=++++x#88WWW$$W$$$$W$$$$$WW$$$$$$WWWWWWW8;:;</text>
+<text class="line" style="animation-delay:231ms" x="16" y="210.55">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;x8W$$$$$$$$$$$$$WW8W8#;;:::::;;;;+oo###oo####88#==o8#<tspan class="eyes" fill="#007e99">@@@@@@@@</tspan>WWW8888WW$$$$$$W$$$$$WW$$$$$$$WWW8x=,:</text>
+<text class="line" style="animation-delay:242ms" x="16" y="219.10">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$$W$$$$$$$$$WWWW88x+xo#######o##oooooooo###88ox+=;<tspan class="eyes" fill="#007e99">@@@@@@@@@@</tspan>+o8oo8W$$$$$$$$$$$WWW$$$$WWox+=:::</text>
+<text class="line" style="animation-delay:253ms" x="16" y="227.65">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#W$$WW$$$$$$WWW8888W#o=;;<tspan class="eyes" fill="#007e99">@@@@@#@@@</tspan>xxoooooooo#8#=;;;;<tspan class="eyes" fill="#007e99">@@##@@#@@</tspan>++=;=oWW$$$$$$$$$WWWW$$$$#+</text>
+<text class="line" style="animation-delay:264ms" x="16" y="236.20">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;x8W$$WW$$$WWWWWW888x;==;;;<tspan class="eyes" fill="#007e99">@@#@@@#@@</tspan>=xxxooooooo#o====++++=++++=;;;=oWWW$$$$$$$WWWW$$$$8</text>
+<text class="line" style="animation-delay:275ms" x="16" y="244.75">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;oWW$$WWWWWWWW88888#x=;;;;<tspan class="eyes" fill="#007e99">@@@####</tspan>=;;=++xxxxxxxoox=;;;;;;;;;;;;:;=oWWWWWW$$$$WWWWW$$$W</text>
+<text class="line" style="animation-delay:286ms" x="16" y="253.30">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#88W$WWWWWWW888888##x+=++==;;;;:::;===++xxxxxxxxx=;;:::::::::;x8W8WWW$$$$WWWWWW$$W;</text>
+<text class="line" style="animation-delay:297ms" x="16" y="261.85">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;#o&#160;#WWWWWWW8+xoooooooo+=;;;;::::::::;======++++++=====;:::::;x8888WW$$$$WWWWWWW$8=</text>
+<text class="line" style="animation-delay:308ms" x="16" y="270.40">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;##&#160;&#160;&#160;&#160;&#160;8WWWWWo::;=+=;::::::::::::::::;;;;;==;;;;;;;;;;:::::;+o##88WWWWWWWWWWWWWWo</text>
+<text class="line" style="animation-delay:319ms" x="16" y="278.95">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+xoo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;o8WWW+::;=;;;::::::::::::::;;;;;;;;;;;;;::::::;;=xooo#88888WWWWWWWWWW8</text>
+<text class="line" style="animation-delay:330ms" x="16" y="287.50">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:+WWWx::+::::::::::::::::::;;;;;::::::;;;:;=+xxooooo####8WWWWWWWWW#</text>
+<text class="line" style="animation-delay:341ms" x="16" y="296.05">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;8WWW#x+o;::::::::::::::::::::::::::::::::::;==+++++==+8WWWWWW8#</text>
+<text class="line" style="animation-delay:352ms" x="16" y="304.60">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8WWWWW88#;:::::::::::::::::::::::::::::::::;;;;;;;;;=8$$WWWW#</text>
+<text class="line" style="animation-delay:363ms" x="16" y="313.15">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;WW888WWW8#;::::::::::::::::::::::;=;:::::::::::::::xW$$$$$8</text>
+<text class="line" style="animation-delay:374ms" x="16" y="321.70">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88##xo8WWW8#=::::::::::::==;====;;;:::::::::::::::+8$$$$$$$#</text>
+<text class="line" style="animation-delay:385ms" x="16" y="330.25">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;==&#160;&#160;&#160;&#160;&#160;o88#o+&#160;&#160;oWWWWW8o;:::::::::::::::::::::::::::::::::+8W$$$$$W8W8#o+</text>
+<text class="line" style="animation-delay:396ms" x="16" y="338.80">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;+xo#888o+;&#160;&#160;&#160;&#160;#WW8WW8#+::::::::::::::::::::::::::::::=#W$$$$$$$8</text>
+<text class="line" style="animation-delay:407ms" x="16" y="347.35">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;===;=;:&#160;&#160;&#160;&#160;&#160;xWWW88WW8#x=::::::::::::::::::::::::;x8W$$$$$$$$$W+</text>
+<text class="line" style="animation-delay:418ms" x="16" y="355.90">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;o8WWWW88WW88o+::::::::::::::::::::=+8WW$$$$$$$$W$$8ox&#160;&#160;&#160;&#160;&#160;;</text>
+<text class="line" style="animation-delay:429ms" x="16" y="364.45">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+##WW8WWWWWWWW8#x;::::::::::::::;xx;=W$$$$WWW$$$W8W$W88###o=</text>
+<text class="line" style="animation-delay:440ms" x="16" y="373.00">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;o##o8WW8WWWWWWW88Wo+;::::::::=+++::;8$$$$W$$WW$$W8<tspan fill="#007e99">%%##</tspan>8#ox</text>
+<text class="line" style="animation-delay:451ms" x="16" y="381.55">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+o#oxxx<tspan fill="#007e99">#%</tspan>8888WWWWWWWWxxx=;::=+x+;::::+WW$$W$$$<tspan fill="#007e99">#</tspan>8WW$W<tspan fill="#007e99">%xxxxx</tspan></text>
+<text class="line" style="animation-delay:462ms" x="16" y="390.10">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;=xoo++==<tspan fill="#007e99">xxxxx%</tspan>8W8WWWWWWo==+xoo+=;::::::xWWW$$W$$<tspan fill="#007e99">###</tspan>8WWW<tspan fill="#007e99">#%xxxxx</tspan></text>
+<text class="line" style="animation-delay:473ms" x="16" y="398.65">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">+xxxx%%</tspan>8WWWWWWW8WWo+++=;;:::;+o8$WWWWW$WWWW<tspan fill="#007e99">@########%xxxxx</tspan></text>
+<text class="line" style="animation-delay:484ms" x="16" y="407.20">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">+xxxx%%####%#</tspan>8W8888$@@$$W8WW$$@@@@@$W$WWWWWWWWWW8<tspan fill="#007e99">##%%xxxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:495ms" x="16" y="415.75">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">++xxx</tspan>&#160;<tspan fill="#007e99">+xxx++xxxxxxxxxxxx%##</tspan>88888888W@@@@@@@@@@@@@@@@$@@@$$$@$<tspan fill="#007e99">##%%%%%%%xxxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:506ms" x="16" y="424.30">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;<tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxx%xxx%%%####%%%##%%#</tspan>@@@@@@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">@%%%%%%%%%%xxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:517ms" x="16" y="432.85">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:;<tspan fill="#007e99">x%xxxxxxxxx%%%%xxxxxxxx%%%%%%##%%%%%%%%%@</tspan>@@@@@@@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">%%%%%%%%%%%xxxxxxxx</tspan></text>
+<text class="line" style="animation-delay:528ms" x="16" y="441.40">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">xxxxxx%xxxxxxxx%%%%xxxxxxxx%%%%%@@@@@@####@</tspan>@@@@@@@@@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">@%%%%%%%%%%%xxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:539ms" x="16" y="449.95">&#160;&#160;&#160;&#160;&#160;<tspan fill="#007e99">xxxxxxxxxx%xxxxxxxx%xx%xxxxxxxx%%%x@</tspan>@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">@#%%%%%%%#%xxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:550ms" x="16" y="458.50">&#160;<tspan fill="#007e99">+xx%xxxxxxxxxx%xxxxxxxxxxx%xxxxxxxx%%%x%</tspan>@@@@@@@@@@@@@@@@@@@@@@@@@@@$$@@@@@@@@@@@@<tspan fill="#007e99">@#%%%%%##xxxxxxx</tspan></text>
+<text class="line" style="animation-delay:561ms" x="16" y="467.05"><tspan fill="#007e99">x%%xxxxxxxxxxxxx%xxxxxxxxxx%xxxxxxxxx%%%x</tspan>W@@@@@@@@@@@@@@@@@@@@@@$W#x+8@@@@@@@@@@@@@@$<tspan fill="#007e99">#%%#%%xxxxxxxx</tspan></text>
+<text class="line" style="animation-delay:572ms" x="16" y="475.60"><tspan fill="#007e99">x%xxxxxxxxxxxxxx%xxxxxxxxxxxxxxxxxxxx%%%x%</tspan>@@@@@@@@@@@$WWW88###ox+++x8@@@@@@@@@@@@@@@@@@<tspan fill="#007e99">@%%xxxxxxxxxxxxxx</tspan></text>
+<text class="line" style="animation-delay:583ms" x="16" y="484.15"><tspan fill="#007e99">x%%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%%%xx#</tspan>@@@@@@@@@@$$W8#ooo+x##8W$@@@@@@@@@@@@@@@@@@$<tspan fill="#007e99">#%xxxxxxxxxxxxxxxx</tspan></text>
+<text class="line" style="animation-delay:594ms" x="16" y="492.70"><tspan fill="#007e99">xxx%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%%xxx</tspan>@@@@@@@@@@@@@@@@@W+x@@@@@@@@@@@@@@@@@@@@@$<tspan fill="#007e99">#xxxxxxxxxxxxxxxxxxxxx</tspan></text>
+<text class="line" style="animation-delay:605ms" x="16" y="501.25"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%%xxx#</tspan>@@@@@@W##ooooxxxx++xxxxxxxxxo$@@@@@@@@@<tspan fill="#007e99">@%xxxxxxxxxxxxxxxxxxxxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:616ms" x="16" y="509.80"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</tspan>W@@@@@$$$$$$$$$$@x+$$$$$$$$$$@@@@@@@@@<tspan fill="#007e99">#xxxxxxxxxxxxxxxxxxx%xxxxxxxxxx</tspan></text>
+<text class="line" style="animation-delay:627ms" x="16" y="518.35"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%</tspan>@@@@@@@@@@@@@@@@#+W@@@@@@@@@@@@@@@@@<tspan fill="#007e99">#xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:638ms" x="16" y="526.90"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</tspan>$@@@@@@@@@@@@@@@8+W@@@@@@@@@@@@@@@$<tspan fill="#007e99">%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx+</tspan></text>
+<text class="line" style="animation-delay:649ms" x="16" y="535.45"><tspan fill="#007e99">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx%</tspan>@@@@@@@@@@@@@@@8+#$$$$$$$$$$$$$$W<tspan fill="#007e99">x%%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx+</tspan></text>
 </g><g font-family="Consolas, &quot;Liberation Mono&quot;, monospace" font-size="19">
-<text x="540" y="45" fill="#007e99" font-weight="bold">qbhx224@github</text>
-<path d="M716.0 39H1089" stroke="#95a5b3"/>
-<text x="540" y="76" fill="#a34213" >Name</text>
-<text x="1090" y="76" fill="#193857" text-anchor="end">千杯寒雪</text>
-<path d="M599.4 72H997" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="102" fill="#a34213" >Role</text>
-<text x="1090" y="102" fill="#193857" text-anchor="end">Student / Developer</text>
-<path d="M599.4 98H856.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="128" fill="#a34213" >School</text>
-<text x="1090" y="128" fill="#193857" text-anchor="end">Ma'anshan University</text>
-<path d="M622.6 124H845.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="154" fill="#a34213" >Location</text>
-<text x="1090" y="154" fill="#193857" text-anchor="end">Ma'anshan, Anhui, China</text>
-<path d="M645.8 150H810.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="180" fill="#a34213" >GitHub Since</text>
-<text x="1090" y="180" fill="#193857" text-anchor="end">Feb 2023</text>
-<path d="M692.2 176H984.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="223" fill="#a34213" >Focus</text>
-<text x="1090" y="223" fill="#193857" text-anchor="end">Software Engineering, AI</text>
-<path d="M611.0 219H798.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="249" fill="#a34213" >Languages</text>
-<text x="1090" y="249" fill="#193857" text-anchor="end">Swift, Dart, TypeScript, Python</text>
-<path d="M657.4 245H717.4000000000001" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="275" fill="#a34213" >Mobile</text>
-<text x="1090" y="275" fill="#193857" text-anchor="end">Swift, Flutter</text>
-<path d="M622.6 271H914.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="301" fill="#a34213" >Web</text>
-<text x="1090" y="301" fill="#193857" text-anchor="end">Vue.js, Next.js, Node.js</text>
-<path d="M587.8 297H798.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="327" fill="#a34213" >Projects</text>
-<text x="1090" y="327" fill="#193857" text-anchor="end">ReSDW-Launcher, apksinstaller</text>
-<path d="M645.8 323H740.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="372" fill="#182535" font-weight="bold">Contact</text>
-<path d="M635.5 366H1089" stroke="#95a5b3"/>
-<text x="540" y="400" fill="#a34213" >Blog</text>
-<text x="1090" y="400" fill="#193857" text-anchor="end">blog.qbhx123.top</text>
-<path d="M599.4 396H891.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="426" fill="#a34213" >Email</text>
-<text x="1090" y="426" fill="#193857" text-anchor="end">qbhx2580@outlook.com</text>
-<path d="M611.0 422H845.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="470" fill="#182535" font-weight="bold">GitHub Stats</text>
-<path d="M693.0 464H1089" stroke="#95a5b3"/>
-<text x="540" y="498" fill="#a34213" >Public Repos</text>
-<text x="1090" y="498" fill="#193857" text-anchor="end">15</text>
-<path d="M692.2 494H1053.8" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="524" fill="#a34213" >Followers</text>
-<text x="1090" y="524" fill="#193857" text-anchor="end">1</text>
-<path d="M657.4 520H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
-<text x="540" y="550" fill="#a34213" >Following</text>
-<text x="1090" y="550" fill="#193857" text-anchor="end">1</text>
-<path d="M657.4 546H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:40ms" x="540" y="40" fill="#007e99" font-weight="bold">qbhx224@github</text>
+<path d="M718.4 34H1090" stroke="#95a5b3"/>
+<text class="line" style="animation-delay:69ms" x="540" y="69" fill="#a34213" >Name</text>
+<text class="line" style="animation-delay:69ms" x="1090" y="69" fill="#193857" text-anchor="end">千杯寒雪</text>
+<path d="M599.4 65H997" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:94ms" x="540" y="94" fill="#a34213" >OS</text>
+<text class="line" style="animation-delay:94ms" x="1090" y="94" fill="#193857" text-anchor="end">Windows, Ubuntu</text>
+<path d="M576.2 90H903.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:119ms" x="540" y="119" fill="#a34213" >Uptime</text>
+<text class="line" style="animation-delay:119ms" x="1090" y="119" fill="#193857" text-anchor="end">3y 10m 13d</text>
+<path d="M622.6 115H961.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:144ms" x="540" y="144" fill="#a34213" >Host</text>
+<text class="line" style="animation-delay:144ms" x="1090" y="144" fill="#193857" text-anchor="end">Ma&#x27;anshan University</text>
+<path d="M599.4 140H845.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:169ms" x="540" y="169" fill="#a34213" >Kernel</text>
+<text class="line" style="animation-delay:169ms" x="1090" y="169" fill="#193857" text-anchor="end">Student / Developer</text>
+<path d="M622.6 165H856.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:194ms" x="540" y="194" fill="#a34213" >IDE</text>
+<text class="line" style="animation-delay:194ms" x="1090" y="194" fill="#193857" text-anchor="end">VS Code, IDEA, Xcode</text>
+<path d="M587.8 190H845.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:219ms" x="540" y="219" fill="#a34213" >Shell</text>
+<text class="line" style="animation-delay:219ms" x="1090" y="219" fill="#193857" text-anchor="end">pwsh, zsh</text>
+<path d="M611.0 215H972.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:244ms" x="540" y="244" fill="#a34213" >Location</text>
+<text class="line" style="animation-delay:244ms" x="1090" y="244" fill="#193857" text-anchor="end">Ma&#x27;anshan, Anhui, China</text>
+<path d="M645.8 240H810.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:283ms" x="540" y="283" fill="#a34213" >Focus.Current</text>
+<text class="line" style="animation-delay:283ms" x="1090" y="283" fill="#193857" text-anchor="end">AI, Cross-platform</text>
+<path d="M703.8 279H868.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:308ms" x="540" y="308" fill="#a34213" >Languages</text>
+<text class="line" style="animation-delay:308ms" x="1090" y="308" fill="#193857" text-anchor="end">Swift, Dart, TypeScript, Python</text>
+<path d="M657.4 304H717.4000000000001" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:333ms" x="540" y="333" fill="#a34213" >Stack</text>
+<text class="line" style="animation-delay:333ms" x="1090" y="333" fill="#193857" text-anchor="end">Flutter, Vue.js, Next.js, Node.js</text>
+<path d="M611.0 329H694.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:358ms" x="540" y="358" fill="#a34213" >Projects</text>
+<text class="line" style="animation-delay:358ms" x="1090" y="358" fill="#193857" text-anchor="end">ReSDW-Launcher, apksinstaller</text>
+<path d="M645.8 354H740.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:383ms" x="540" y="383" fill="#a34213" >Status</text>
+<text class="line" style="animation-delay:383ms" x="1090" y="383" fill="#193857" text-anchor="end">Always Learning</text>
+<path d="M622.6 379H903.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:424ms" x="540" y="424" fill="#182535" font-weight="bold">Contact</text>
+<path d="M637.2 418H1090" stroke="#95a5b3"/>
+<text class="line" style="animation-delay:452ms" x="540" y="452" fill="#a34213" >Blog</text>
+<text class="line" style="animation-delay:452ms" x="1090" y="452" fill="#193857" text-anchor="end">blog.qbhx123.top</text>
+<path d="M599.4 448H891.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:477ms" x="540" y="477" fill="#a34213" >Email</text>
+<text class="line" style="animation-delay:477ms" x="1090" y="477" fill="#193857" text-anchor="end">qbhx2580@outlook.com</text>
+<path d="M611.0 473H845.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:520ms" x="540" y="520" fill="#182535" font-weight="bold">GitHub Stats</text>
+<path d="M695.2 514H1090" stroke="#95a5b3"/>
+<text class="line" style="animation-delay:549ms" x="540" y="549" fill="#a34213" >Public Repos</text>
+<text class="line" style="animation-delay:549ms" x="793" y="549" fill="#193857" text-anchor="end">15</text>
+<path d="M692.2 545H756.8" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:549ms" x="832" y="549" fill="#a34213" >Stars</text>
+<text class="line" style="animation-delay:549ms" x="1090" y="549" fill="#193857" text-anchor="end">0</text>
+<path d="M903.0 545H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:575ms" x="540" y="575" fill="#a34213" >Commits</text>
+<text class="line" style="animation-delay:575ms" x="793" y="575" fill="#193857" text-anchor="end">96</text>
+<path d="M634.2 571H756.8" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:575ms" x="832" y="575" fill="#a34213" >Followers</text>
+<text class="line" style="animation-delay:575ms" x="1090" y="575" fill="#193857" text-anchor="end">1</text>
+<path d="M949.4 571H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:601ms" x="540" y="601" fill="#a34213" >Contrib. Repos</text>
+<text class="line" style="animation-delay:601ms" x="793" y="601" fill="#193857" text-anchor="end">8</text>
+<path d="M715.4 597H768.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:601ms" x="832" y="601" fill="#a34213" >Pull Requests</text>
+<text class="line" style="animation-delay:601ms" x="1090" y="601" fill="#193857" text-anchor="end">0</text>
+<path d="M995.8 597H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:627ms" x="540" y="627" fill="#a34213" >Line Changes</text>
+<text class="line" style="animation-delay:627ms" x="1090" y="627" fill="#193857" text-anchor="end">+183,750  /  -3,204</text>
+<path d="M692.2 623H856.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:574ms" x="30" y="574" fill="#182535" font-weight="bold">Languages by bytes</text>
+<path d="M254.79999999999998 568H496" stroke="#95a5b3"/>
+<text class="line" style="animation-delay:607ms" x="30" y="607" fill="#a34213" >C#</text>
+<text class="line" style="animation-delay:607ms" x="496" y="607" fill="#193857" text-anchor="end">37.5%</text>
+<rect x="175" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="185" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="195" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="205" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="215" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="225" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="235" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="245" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="255" y="594" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="265" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="275" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="285" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="295" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="305" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="315" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="325" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="335" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="345" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="355" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="365" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="375" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="385" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="395" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="405" y="594" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<text class="line" style="animation-delay:636ms" x="30" y="636" fill="#a34213" >Dart</text>
+<text class="line" style="animation-delay:636ms" x="496" y="636" fill="#193857" text-anchor="end">33.0%</text>
+<rect x="175" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="185" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="195" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="205" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="215" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="225" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="235" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="245" y="623" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="255" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="265" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="275" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="285" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="295" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="305" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="315" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="325" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="335" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="345" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="355" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="365" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="375" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="385" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="395" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="405" y="623" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<text class="line" style="animation-delay:665ms" x="30" y="665" fill="#a34213" >Swift</text>
+<text class="line" style="animation-delay:665ms" x="496" y="665" fill="#193857" text-anchor="end">18.5%</text>
+<rect x="175" y="652" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="185" y="652" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="195" y="652" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="205" y="652" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="215" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="225" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="235" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="245" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="255" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="265" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="275" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="285" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="295" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="305" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="315" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="325" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="335" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="345" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="355" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="365" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="375" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="385" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="395" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="405" y="652" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<text class="line" style="animation-delay:694ms" x="30" y="694" fill="#a34213" >Kotlin</text>
+<text class="line" style="animation-delay:694ms" x="496" y="694" fill="#193857" text-anchor="end">2.5%</text>
+<rect x="175" y="681" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="185" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="195" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="205" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="215" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="225" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="235" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="245" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="255" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="265" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="275" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="285" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="295" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="305" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="315" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="325" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="335" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="345" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="355" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="365" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="375" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="385" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="395" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="405" y="681" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<text class="line" style="animation-delay:723ms" x="30" y="723" fill="#a34213" >TypeScript</text>
+<text class="line" style="animation-delay:723ms" x="496" y="723" fill="#193857" text-anchor="end">2.2%</text>
+<rect x="175" y="710" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="185" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="195" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="205" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="215" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="225" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="235" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="245" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="255" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="265" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="275" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="285" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="295" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="305" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="315" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="325" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="335" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="345" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="355" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="365" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="375" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="385" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="395" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="405" y="710" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<text class="line" style="animation-delay:752ms" x="30" y="752" fill="#a34213" >Other</text>
+<text class="line" style="animation-delay:752ms" x="496" y="752" fill="#193857" text-anchor="end">6.3%</text>
+<rect x="175" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="185" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="195" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="205" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="215" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="225" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="235" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="245" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="255" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="265" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="275" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="285" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="295" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="305" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="315" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="325" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="335" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="345" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="355" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="365" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="375" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="385" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="395" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="405" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<text class="line" style="animation-delay:670ms" x="540" y="670" fill="#182535" font-weight="bold">Mission / 2028 考研  </text>
+<path d="M776.4 664H1090" stroke="#95a5b3"/>
+<text class="line" style="animation-delay:700ms" x="540" y="700" fill="#a34213" >Target</text>
+<text class="line" style="animation-delay:700ms" x="1090" y="700" fill="#193857" text-anchor="end">NUIST</text>
+<path d="M622.6 696H1019.0" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:726ms" x="540" y="726" fill="#a34213" >Est. 2027-12-25</text>
+<text class="line" style="animation-delay:726ms" x="1090" y="726" fill="#193857" text-anchor="end">371 days left</text>
+<path d="M727.0 722H926.2" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
+<text class="line" style="animation-delay:752ms" x="540" y="752" fill="#a34213" >Progress</text>
+<text class="line" style="animation-delay:752ms" x="1090" y="752" fill="#193857" text-anchor="end">15.7%</text>
+<rect x="671" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="681" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="691" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="701" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="711" y="739" width="7" height="14" fill="#007e99" opacity="1"/>
+<rect x="721" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="731" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="741" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="751" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="761" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="771" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="781" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="791" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="801" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="811" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="821" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="831" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="841" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="851" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="861" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="871" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="881" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="891" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="901" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="911" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="921" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="931" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="941" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="951" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="961" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="971" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="981" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="991" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<rect x="1001" y="739" width="7" height="14" fill="#95a5b3" opacity="0.34"/>
+<path d="M30 783H1090" stroke="#95a5b3"/>
+<text class="line" style="animation-delay:819ms" x="30" y="819" fill="#007e99" >qbhx224@github:~$</text>
+<text class="line" style="animation-delay:819ms" x="242" y="819" fill="#182535" >echo &quot;o(TヘTo)~&quot;</text>
+<rect class="cursor" x="436" y="802" width="10" height="20" fill="#a34213"/>
 </g></svg>

@@ -10,6 +10,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qbhx224/qbhx224/output/github-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/qbhx224/qbhx224/output/github-snake.svg" alt="GitHub contribution snake">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img width="100%" src="./assets/activity-light.svg" alt="GitHub contributions over the last year · pixel cat chasing a fish">
 </picture>
