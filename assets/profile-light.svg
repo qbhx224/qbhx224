@@ -129,7 +129,7 @@
 <text class="line" style="animation-delay:549ms" x="1090" y="549" fill="#193857" text-anchor="end">0</text>
 <path d="M903.0 545H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:575ms" x="540" y="575" fill="#a34213" >Commits</text>
-<text class="line" style="animation-delay:575ms" x="793" y="575" fill="#193857" text-anchor="end">96</text>
+<text class="line" style="animation-delay:575ms" x="793" y="575" fill="#193857" text-anchor="end">97</text>
 <path d="M634.2 571H756.8" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:575ms" x="832" y="575" fill="#a34213" >Followers</text>
 <text class="line" style="animation-delay:575ms" x="1090" y="575" fill="#193857" text-anchor="end">1</text>
@@ -141,7 +141,7 @@
 <text class="line" style="animation-delay:601ms" x="1090" y="601" fill="#193857" text-anchor="end">0</text>
 <path d="M995.8 597H1065.4" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:627ms" x="540" y="627" fill="#a34213" >Line Changes</text>
-<text class="line" style="animation-delay:627ms" x="1090" y="627" fill="#193857" text-anchor="end">+183,750  /  -3,204</text>
+<text class="line" style="animation-delay:627ms" x="1090" y="627" fill="#193857" text-anchor="end">+185,656  /  -3,536</text>
 <path d="M692.2 623H856.6" stroke="#95a5b3" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:574ms" x="30" y="574" fill="#182535" font-weight="bold">Languages by bytes</text>
 <path d="M254.79999999999998 568H496" stroke="#95a5b3"/>
