@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="60" viewBox="0 0 360 60">
+<rect width="360" height="60" rx="7" fill="#19232e"/>
+<path stroke="#ffab78" stroke-width="3" d="M5 58H355"/>
+<g transform="translate(134 17)">
+<path d="M1 2h22v15H1z M12 17v5 M6 22h12 M5 7l3 3-3 3 M11 13h6" stroke="#ffab78" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="38" y="19" font-family="Consolas, &quot;Liberation Mono&quot;, monospace" font-size="20" fill="#edf3fa">BLOG</text>
+</g></svg>

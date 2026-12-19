@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="60" viewBox="0 0 360 60">
+<rect width="360" height="60" rx="7" fill="#19232e"/>
+<path stroke="#48d6e8" stroke-width="3" d="M5 58H355"/>
+<g transform="translate(114 17)">
+<path d="M4 6h16q3 0 3 3v10q0 3-3 3H4q-3 0-3-3V9q0-3 3-3 M6 1l5 5 M18 1l-5 5 M8 12v4 M16 12v4" stroke="#48d6e8" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="38" y="19" font-family="Consolas, &quot;Liberation Mono&quot;, monospace" font-size="20" fill="#edf3fa">BILIBILI</text>
+</g></svg>
