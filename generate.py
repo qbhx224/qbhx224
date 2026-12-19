@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+import re
 import sys
 from urllib.request import urlopen
 
@@ -15,12 +16,26 @@ assets.mkdir(exist_ok=True)
 portrait = Path('portrait.txt').read_text().splitlines()
 font = 'Consolas, &quot;Liberation Mono&quot;, monospace'
 
+def dark_portrait(row):
+    # Reverse the density ramp only for grayscale pixels. Preserve cyan accents.
+    ramp = str.maketrans('@$W8#ox+=;:,.', '..:;-+=ox#W%M')
+    parts = row.split('[')
+    result = parts[0].translate(ramp)
+    for part in parts[1:]:
+        accent, rest = part.split(']')
+        result += '[' + accent + ']' + rest.translate(ramp)
+    return result
+
 def render(theme, bg, ink, key, blue, muted, art, cyan):
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 582" width="1120" height="582">',
            f'<rect width="1120" height="582" rx="18" fill="{bg}"/>',
            f'<g font-family="{font}" font-size="9" fill="{art}" xml:space="preserve">']
     for i, row in enumerate(portrait):
-        row = row.replace(' ', '&#160;').replace('[', f'<tspan fill="{cyan}">').replace(']', '</tspan>')
+        if theme == 'dark':
+            row = re.sub(r'[.:]+', r'<tspan fill="#72879e">\g<0></tspan>', dark_portrait(row).replace(' ', '&#160;'))
+        else:
+            row = row.replace(' ', '&#160;')
+        row = row.replace('[', f'<tspan fill="{cyan}">').replace(']', '</tspan>')
         svg.append(f'<text x="15" y="{27+i*10.85:.2f}">{row}</text>')
     svg.append(f'</g><g font-family="{font}" font-size="19">')
 
@@ -65,7 +80,7 @@ def render(theme, bg, ink, key, blue, muted, art, cyan):
     svg.append('</g></svg>')
     (assets/f'profile-{theme}.svg').write_text('\n'.join(svg)+'\n',encoding='utf-8')
 
-render('dark','#10171f','#edf3fa','#ffab78','#c5e1fa','#526577','#b9cadc','#48d6e8')
+render('dark','#10171f','#edf3fa','#ffab78','#c5e1fa','#526577','#fff2e8','#48d6e8')
 render('light','#f6f8fa','#182535','#a34213','#193857','#95a5b3','#263649','#007e99')
 
 icons = {
