@@ -80,7 +80,7 @@
 <text class="line" style="animation-delay:94ms" x="1090" y="94" fill="#c5e1fa" text-anchor="end">Windows, Ubuntu</text>
 <path d="M576.2 90H903.0" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:119ms" x="540" y="119" fill="#ffab78" >Uptime</text>
-<text class="line" style="animation-delay:119ms" x="1090" y="119" fill="#c5e1fa" text-anchor="end">3y 10m 14d</text>
+<text class="line" style="animation-delay:119ms" x="1090" y="119" fill="#c5e1fa" text-anchor="end">3y 10m 15d</text>
 <path d="M622.6 115H961.0" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:144ms" x="540" y="144" fill="#ffab78" >Host</text>
 <text class="line" style="animation-delay:144ms" x="1090" y="144" fill="#c5e1fa" text-anchor="end">Ma&#x27;anshan University</text>
@@ -129,7 +129,7 @@
 <text class="line" style="animation-delay:549ms" x="1090" y="549" fill="#c5e1fa" text-anchor="end">1</text>
 <path d="M903.0 545H1065.4" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:575ms" x="540" y="575" fill="#ffab78" >Commits</text>
-<text class="line" style="animation-delay:575ms" x="793" y="575" fill="#c5e1fa" text-anchor="end">153</text>
+<text class="line" style="animation-delay:575ms" x="793" y="575" fill="#c5e1fa" text-anchor="end">154</text>
 <path d="M634.2 571H745.2" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:575ms" x="832" y="575" fill="#ffab78" >Followers</text>
 <text class="line" style="animation-delay:575ms" x="1090" y="575" fill="#c5e1fa" text-anchor="end">1</text>
@@ -141,12 +141,12 @@
 <text class="line" style="animation-delay:601ms" x="1090" y="601" fill="#c5e1fa" text-anchor="end">1</text>
 <path d="M995.8 597H1065.4" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:627ms" x="540" y="627" fill="#ffab78" >Line Changes</text>
-<text class="line" style="animation-delay:627ms" x="1090" y="627" fill="#c5e1fa" text-anchor="end">+204,377  /  -6,180</text>
+<text class="line" style="animation-delay:627ms" x="1090" y="627" fill="#c5e1fa" text-anchor="end">+204,407  /  -6,181</text>
 <path d="M692.2 623H856.6" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:574ms" x="30" y="574" fill="#edf3fa" font-weight="bold">Languages by bytes</text>
 <path d="M254.79999999999998 568H496" stroke="#526577"/>
 <text class="line" style="animation-delay:607ms" x="30" y="607" fill="#ffab78" >C#</text>
-<text class="line" style="animation-delay:607ms" x="496" y="607" fill="#c5e1fa" text-anchor="end">33.4%</text>
+<text class="line" style="animation-delay:607ms" x="496" y="607" fill="#c5e1fa" text-anchor="end">33.5%</text>
 <rect x="175" y="594" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="185" y="594" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="195" y="594" width="7" height="14" fill="#48d6e8" opacity="1"/>
@@ -172,7 +172,7 @@
 <rect x="395" y="594" width="7" height="14" fill="#526577" opacity="0.34"/>
 <rect x="405" y="594" width="7" height="14" fill="#526577" opacity="0.34"/>
 <text class="line" style="animation-delay:636ms" x="30" y="636" fill="#ffab78" >Dart</text>
-<text class="line" style="animation-delay:636ms" x="496" y="636" fill="#c5e1fa" text-anchor="end">29.3%</text>
+<text class="line" style="animation-delay:636ms" x="496" y="636" fill="#c5e1fa" text-anchor="end">29.2%</text>
 <rect x="175" y="623" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="185" y="623" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="195" y="623" width="7" height="14" fill="#48d6e8" opacity="1"/>
@@ -250,7 +250,7 @@
 <rect x="395" y="681" width="7" height="14" fill="#526577" opacity="0.34"/>
 <rect x="405" y="681" width="7" height="14" fill="#526577" opacity="0.34"/>
 <text class="line" style="animation-delay:723ms" x="30" y="723" fill="#ffab78" >Java</text>
-<text class="line" style="animation-delay:723ms" x="496" y="723" fill="#c5e1fa" text-anchor="end">4.0%</text>
+<text class="line" style="animation-delay:723ms" x="496" y="723" fill="#c5e1fa" text-anchor="end">3.9%</text>
 <rect x="175" y="710" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="185" y="710" width="7" height="14" fill="#526577" opacity="0.34"/>
 <rect x="195" y="710" width="7" height="14" fill="#526577" opacity="0.34"/>
@@ -276,7 +276,7 @@
 <rect x="395" y="710" width="7" height="14" fill="#526577" opacity="0.34"/>
 <rect x="405" y="710" width="7" height="14" fill="#526577" opacity="0.34"/>
 <text class="line" style="animation-delay:752ms" x="30" y="752" fill="#ffab78" >Other</text>
-<text class="line" style="animation-delay:752ms" x="496" y="752" fill="#c5e1fa" text-anchor="end">8.7%</text>
+<text class="line" style="animation-delay:752ms" x="496" y="752" fill="#c5e1fa" text-anchor="end">8.6%</text>
 <rect x="175" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="185" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="195" y="739" width="7" height="14" fill="#526577" opacity="0.34"/>
@@ -307,16 +307,16 @@
 <text class="line" style="animation-delay:700ms" x="1090" y="700" fill="#c5e1fa" text-anchor="end">NUIST</text>
 <path d="M622.6 696H1019.0" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:726ms" x="540" y="726" fill="#ffab78" >Est. 2027-12-18</text>
-<text class="line" style="animation-delay:726ms" x="1090" y="726" fill="#c5e1fa" text-anchor="end">363 days left</text>
+<text class="line" style="animation-delay:726ms" x="1090" y="726" fill="#c5e1fa" text-anchor="end">362 days left</text>
 <path d="M727.0 722H926.2" stroke="#526577" stroke-width="2" stroke-dasharray="2 8"/>
 <text class="line" style="animation-delay:752ms" x="540" y="752" fill="#ffab78" >Progress</text>
-<text class="line" style="animation-delay:752ms" x="1090" y="752" fill="#c5e1fa" text-anchor="end">16.2%</text>
+<text class="line" style="animation-delay:752ms" x="1090" y="752" fill="#c5e1fa" text-anchor="end">16.4%</text>
 <rect x="671" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="681" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="691" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="701" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="711" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
-<rect x="721" y="739" width="7" height="14" fill="#526577" opacity="0.34"/>
+<rect x="721" y="739" width="7" height="14" fill="#48d6e8" opacity="1"/>
 <rect x="731" y="739" width="7" height="14" fill="#526577" opacity="0.34"/>
 <rect x="741" y="739" width="7" height="14" fill="#526577" opacity="0.34"/>
 <rect x="751" y="739" width="7" height="14" fill="#526577" opacity="0.34"/>
